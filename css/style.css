@@ -138,7 +138,7 @@ color: white;
 }
 .logo h1 
 {
-font-size: 35px;    
+font-size: 25px !important;    
 }
 .nav 
 {
@@ -245,5 +245,6 @@ margin-top: 5%;
 /* mobile dekstop or large device */
 @media only  screen and (min-width:1025px) and (max-width:1440px)
 {
+
 
 }
